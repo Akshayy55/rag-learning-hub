@@ -1,0 +1,17 @@
+/* Consistent typography and comfortable reading width for long chapters */
+:root { --rag-reading-width: 920px; }
+.md-grid { max-width: 1480px; }
+.md-content { max-width: var(--rag-reading-width); }
+.md-typeset { font-size: 0.78rem; line-height: 1.78; letter-spacing: 0.005em; }
+.md-typeset h1 { font-size: 2rem; line-height: 1.2; font-weight: 800; letter-spacing: -0.035em; margin-bottom: 1.1rem; }
+.md-typeset h2 { font-size: 1.48rem; line-height: 1.32; font-weight: 750; letter-spacing: -0.02em; margin-top: 2.7rem; padding-bottom: 0.45rem; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset h3 { font-size: 1.12rem; line-height: 1.4; font-weight: 700; margin-top: 1.8rem; }
+.md-typeset h4 { font-size: 0.94rem; line-height: 1.45; font-weight: 700; margin-top: 1.35rem; }
+.md-typeset p, .md-typeset li { line-height: 1.8; }
+.md-typeset blockquote { border-left-width: 0.2rem; border-radius: 0.2rem; padding: 0.65rem 1rem; background: var(--md-code-bg-color); }
+.md-typeset pre { border: 1px solid var(--md-default-fg-color--lightest); border-radius: 0.55rem; box-shadow: none; }
+.md-typeset code { font-size: 0.82em; }
+.md-typeset table:not([class]) { display: table; width: 100%; font-size: 0.9em; }
+.md-typeset table:not([class]) th { font-weight: 700; white-space: normal; }
+.md-typeset hr { margin: 2.6rem 0; border-bottom-color: var(--md-default-fg-color--lightest); }
+.md-typeset .task-list-item { list-style: none; }

@@ -1,0 +1,53 @@
+site_name: RAG Learning Hub — Complete Edition
+site_description: Detailed RAG textbook, diagrams, code and interview preparation
+theme:
+  name: material
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+extra_css:
+  - stylesheets/extra.css
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Start here: index.md
+  - Learning roadmap: roadmap.md
+  - 01 RAG from zero: chapters/01-rag-from-zero.md
+  - 02 Complete architecture: chapters/02-architecture.md
+  - 03 Document ingestion: chapters/03-ingestion.md
+  - 04 Preprocessing: chapters/04-preprocessing.md
+  - 05 Chunking: chapters/05-chunking.md
+  - 06 Embeddings: chapters/06-embeddings.md
+  - 07 Vector databases: chapters/07-vector-databases.md
+  - 08 Indexing explained: chapters/08-indexing.md
+  - 09 Query-time retrieval: chapters/09-query-retrieval.md
+  - 10 Top-K and retrieval methods: chapters/10-top-k-retrieval.md
+  - 11 Reranking: chapters/11-reranking.md
+  - 12 Prompt and generation: chapters/12-generation.md
+  - 13 Evaluation: chapters/13-evaluation.md
+  - 14 Ingestion reliability: chapters/14-reliability.md
+  - 15 Production RAG: chapters/15-production.md
+  - 16 Build the GitHub project: chapters/16-build-project.md
+  - 17 Clarifications and follow-ups: chapters/17-follow-up-questions.md
+  - 18 RAG from fundamentals to production: chapters/18-rag-fundamentals-to-production.md
+  - 18 Interview questions and answers: interview-questions.md
+  - Glossary: glossary.md
